@@ -10,7 +10,7 @@ Fastify • TypeScript • Drizzle • PostgreSQL • Docker
 
 ### 🏋️ Gym-Pass Node
 Modern backend structure with validation, Docker and CI-ready setup.
-Node.js • TypeScript • PostgreSQL
+Fastify • TypeScript • Prisma • PostgreSQL • Docker 
 
 ### 🌿 Laravel Backend Project
 RESTful API with authentication and PostgreSQL integration.
@@ -20,7 +20,7 @@ Laravel • PHP
 
 ## 🛠️ Tech Stack
 Node.js • TypeScript • Fastify • Laravel  
-PostgreSQL • Drizzle ORM • Docker  
+PostgreSQL • Drizzle/Prisma ORM • Docker  
 
 ---
 
